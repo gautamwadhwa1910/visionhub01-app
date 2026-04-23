@@ -1,0 +1,8 @@
+flask
+flask-socketio
+flask-cors
+opencv-python
+mediapipe
+numpy<2
+tensorflow==2.15.0
+cvzone
